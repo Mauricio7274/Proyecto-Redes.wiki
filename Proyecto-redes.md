@@ -1,0 +1,1 @@
+primero se comenzó con la estructura de la topología a crear mostrada en el documento, una vez hecho, comenzamos a la configuracion del las vlans y los switches 
